@@ -44,7 +44,7 @@ Column Name  | Description | Notes
 Contains details of individual MOT test failure items. 
 | Column Name | Description | Notes |
 | :--- | :--- | :--- |
-| **test_id** | Unique Identifier for a test. References associated test in Vehicle Test Result table. |
+| **test_id** | Unique Identifier for a test. References associated test in **'test_result'** table. |
 | **rfr_id** | Reason for Rejection ID | |
 | **rfr_type** | Reason for Rejection Type (detailed description in a separate table below) | 'F', 'P', 'A', 'M' |
 | **mot_test_rfr_location_type_id** | Failure Location ID. References associated failure location in Failure Location table. The location ID identifies the lateral, longitudinal and vertical position of the RfR (where applicable). |
