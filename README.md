@@ -15,7 +15,7 @@ Column Name  | Description | Notes
 --- | --- | ---
 **test_id** | Unique identifier for a test | 
 **vehicle_id** | Unique id of vehicle | 
-**test_date** | Date of test | Will be dropped
+**test_date** | Date of test | Dropped
 **test_class_id** | Id of vehicle class | Will be dropped as we analyze only Class II
 **test_type** | Test type | 'NT' (Full initial test),  'RT' (Full retest of vehicle. Derived by system, not selected by NT)
 **test_result** | Result of the test | Detailed description in a separate table below
@@ -23,8 +23,8 @@ Column Name  | Description | Notes
 **postcode_area** | Test location | High-level postcode region
 **make** | Vehicle brand | 
 **model** | Vehicle model | 
-**colour** | Vehicle colour  | Will be dropped
-**fuel_type** | Vehicle fuel type | Will be dropped (99.8% motorcycles use petrol)
+**colour** | Vehicle colour  | Dropped
+**fuel_type** | Vehicle fuel type | Dropped (99.8% motorcycles use petrol)
 **cylinder_capacity** | Vehicle engine power | 
 **first_use_date** | Vehicle date of first use | 
 **completed_date** | Date and time of test completion | 
@@ -44,11 +44,11 @@ Column Name  | Description | Notes
 Contains details of individual MOT test failure items. 
 | Column Name | Description | Notes |
 | :--- | :--- | :--- |
-| **test_id** | Unique Identifier for a test. References associated test in **'test_result'** table. |
-| **rfr_id** | Reason for Rejection ID | |
-| **rfr_type** | Reason for Rejection Type (detailed description in a separate table below) | 'F', 'P', 'A', 'M' |
-| **mot_test_rfr_location_type_id** | Failure Location ID. References associated failure location in Failure Location table. The location ID identifies the lateral, longitudinal and vertical position of the RfR (where applicable). |
-| **dangerous_mark** | Dangerous Item Marker | Up to 19ᵗʰ May 2018, where a tester could choose to denote that a failure item was dangerous (will be dropped) |
+| **test_id** | Unique identifier for a test. References associated test in **'test_result'** table. |
+| **rfr_id** | Reason for rejection ID | |
+| **rfr_type** | Reason for rejection Type (detailed description in a separate table below) | 'F', 'P', 'A', 'M' |
+| **mot_test_rfr_location_type_id** | Failure location ID. References associated failure location in Failure Location table. The location ID identifies the lateral, longitudinal and vertical position of the RfR (where applicable). | Dropped
+| **dangerous_mark** | Dangerous Item Marker | Up to 19ᵗʰ May 2018, where a tester could choose to denote that a failure item was dangerous (dropped) |
 completed_date | Date and time of test completion | 
 
 #### `['rfr_type']` column
@@ -66,14 +66,14 @@ Contains details of individual reasons for rejection (rfrs).
 | Column Name | Description | Notes |
 | :--- | :--- | :--- |
 | **rfr_id** | Reason for Rejection ID |  
-| **test_class_id** | Class of Vehicle Tested | Will be dropped as we analyze only Class II
+| **test_class_id** | Class of Vehicle Tested | Dropped, as we analyze only Class II
 | **test_item_id** | Test Item ID | References parent test item in Test Item Group table (with Test Class ID) |
 | **rfr\_deficiency\_category** | EU category | 'Pre-EU Directive', 'Minor', 'Major', 'Dangerous' |
 | **minor_item** | Minor Item Marker – Specifies whether an item can be classified as minor (qualifies for free partial retest). | 
-| **rfr_desc** | RfR Short Description | Text printed on VT30 test failure document (Will be dropped ) | 
+| **rfr_desc** | RfR Short Description | Text printed on VT30 test failure document (Dropped) | 
 | **rfr_loc_marker** | RfR Location Marker – Specifies whether further location details are required against this item. | 
-| **rfr_insp_manual_desc** | RfR Inspection Manual Description | will be renamed to `rfr_desc`
-| **rfr_advisory_text** | Advisory Notice Text | Text printed for type 'A' Test Items on Advisory Notice (Will be dropped ) |
+| **rfr_insp_manual_desc** | RfR Inspection Manual Description | renamed to `rfr_desc`
+| **rfr_advisory_text** | Advisory Notice Text | Text printed for type 'A' Test Items on Advisory Notice (Dropped) |
 | **test_item_set_section_id** | | References top level test item in Test Item Group table (with Test Class ID) |
 
 <br>
