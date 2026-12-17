@@ -1,4 +1,6 @@
 # MOT test for motorcycles
+[link to the project with interactive plots](https://nbviewer.org/github/sttseitlin/MOT-test-for-motorcycles/blob/main/moto.ipynb?flush_cache=true)
+
 The MOT Test is an annual test of vehicle safety, roadworthiness aspects and exhaust emissions required in the United Kingdom for most vehicles over three years old. The goal of this project is to analyze the results of MOT tests conducted by Class II vehicles, which include all motorcycles with or without sidecars. Class II also includes Class I(motorcycles up to 200cc). The period of analysis is 2024.
 
 In the `'test_result'` table, one "vehicle_id" can have several "test_id" values, meaning that the tests prior to the last one were unsuccessful. In addition to failed and passed final tests, there are also "vehicle_id" entries whose owners decided not to retake the test for various reasons. A test is considered failed if one or more vehicle items have the category "Dangerous" or "Major" in the `['rfr_deficiency_category']` column and "F" in the `['rfr_type_code']`. 
